@@ -1,6 +1,7 @@
 ## Deployment guide from CLI with terraform install on the provision server
 
 a. Clone the repo and go inside the top level folder.
+
 b. Copy the example variables file and update it as required based on your dev setup
    > cp terraform.tfvars.example terraform.tfvars
 
